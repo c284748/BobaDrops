@@ -1,0 +1,32 @@
+img {
+ width:700px   
+}
+body {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    background: rgb(212, 25, 25);
+    color:rgb(244, 212, 137);
+    
+}
+#text {
+  margin-left: 45px;
+  margin-right: 45px;
+  margin-top: 30px;
+}
+img {
+  -webkit-mask-image: radial-gradient(ellipse, rgb(255, 0, 0) 60%, transparent 10%);
+  mask-image: radial-gradient(ellipse, black 60%, transparent 70%);
+}
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+  
+  background: 
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.161), transparent 15%),
+    linear-gradient(to top, rgba(252, 252, 252, 0.3), transparent 15%),
+    linear-gradient(to right, rgba(255, 236, 166, 0.87), transparent 10%),
+    linear-gradient(to left, rgba(255, 236, 166, 0.87), transparent 10%);
+}
